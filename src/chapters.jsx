@@ -1,6 +1,6 @@
 import {useState} from 'react';
 
-const img = (name) => `/images/${name}`;
+const img = (name) => `images/${name}`;
 
 function FlipCard({image, title, text}) {
   const [flipped, setFlipped] = useState(false);
