@@ -201,12 +201,12 @@ export function Promises({onNext}) {
 }
 
 const memories = [
-  {image: 'couple-1.jpg', caption: 'With Jaan 🌸'},
-  {image: 'couple-2.jpg', caption: 'Strolling with Jaan ☕'},
-  {image: 'couple-3.jpg', caption: "Jaan ki smile 🌅"},
-  {image: 'couple-4.jpg', caption: 'Our little world 🌙'},
-  {image: 'couple-5.jpg', caption: 'Golden hours ☀️'},
-  {image: 'couple-6.jpg', caption: 'Forever us 💕'},
+  {image: '1st.jpeg', caption: 'With Jaan 🌸'},
+  {image: '3rd.jpeg', caption: 'Strolling with Jaan ☕'},
+  {image: '2nnd.jpeg', caption: "Jaan ki smile 🌅"},
+  {image: '4th.jpeg', caption: 'Our little world 🌙'},
+  {image: '5th.jpeg', caption: 'Golden hours ☀️'},
+  {image: '6th.jpeg', caption: 'Forever us 💕'},
 ];
 
 function MemoryCard({m, n, featured = false, className = ''}) {

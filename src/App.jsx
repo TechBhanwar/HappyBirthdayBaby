@@ -1,4 +1,4 @@
-import {useState} from 'react';
+import {useEffect, useState} from 'react';
 import {Intro, Moon, Letter, Promises, Memories, Constellation, SafePlace, Finale} from './chapters';
 
 const CHAPTERS = [Intro, Moon, Letter, Promises, Memories, Constellation, SafePlace, Finale];
@@ -30,6 +30,10 @@ export default function App() {
   const isFirst = step === 0;
   const isLast = step === CHAPTERS.length - 1;
   const Chapter = CHAPTERS[step];
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [step]);
 
   return (
     <div className="app-shell">
